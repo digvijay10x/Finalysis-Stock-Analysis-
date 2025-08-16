@@ -1,0 +1,1 @@
+pip install pandas requests sqlalchemy scikit-learn psycopg2-binary python-dotenv openpyxl jupyter matplotlib seaborn
